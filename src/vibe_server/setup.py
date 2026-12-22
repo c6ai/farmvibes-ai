@@ -25,9 +25,9 @@ setup(
         "fastapi~=0.109.1",
         "fastapi-versioning~=0.10.0",
         "requests~=2.32.0",
-        "starlette~=0.36.2",
+        "starlette~=1.7.0",
         "uvicorn~=0.13.4",
-        "urllib3~=1.26.8",
+        "urllib3~=2.8.1",
         "psutil~=5.9.0",
     ],
     entry_points={
