@@ -14,7 +14,7 @@ setup(
     packages=find_packages(exclude=["tests*"]),
     python_requires="~=3.8",
     install_requires=[
-        "aiohttp~=3.9.0",
+        "aiohttp~=3.14.5",
         "aiohttp-retry~=2.8.3",
         "azure-keyvault>=4.1.0",
         "jsonschema~=4.6",
@@ -33,7 +33,7 @@ setup(
         "fastapi~=0.109.1",
         "httptools~=0.6.0",
         "gunicorn~=21.2.0",
-        "opentelemetry-api~=1.20.0",
+        "opentelemetry-api~=1.46.2",
         "opentelemetry-sdk~=1.20.0",
         "opentelemetry-exporter-otlp~=1.20.0",
         "opentelemetry-instrumentation~=0.41b0",
